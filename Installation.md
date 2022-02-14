@@ -6,3 +6,5 @@ To run Project Aquarius, you have to different options. The first option will al
 MacOS
 Linux
 FreeBSD
+
+# Windows
